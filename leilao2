@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>AutoLeilões</title>
+
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#111;
+color:white;
+}
+
+header{
+background:#c40000;
+padding:20px;
+text-align:center;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#1e1e1e;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+}
+
+button{
+background:#c40000;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff0000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🚗 AutoLeilões</h1>
+<p>Leilões automotivos toda quarta-feira</p>
+</header>
+
+<div class="container">
+
+<h2>🔨 Leilões</h2>
+
+<div class="card">
+<h3>Toyota Corolla 2020</h3>
+<p>Lance atual: R$ <span id="lance">42500</span></p>
+<button onclick="darLance()">Dar lance +500</button>
+</div>
+
+<div class="card">
+<h3>Honda Civic 2019</h3>
+<p>Lance inicial: R$ 38.000</p>
+<button>Participar</button>
+</div>
+
+<div class="card">
+<h3>BMW 320i 2018</h3>
+<p>Lance inicial: R$ 75.000</p>
+<button>Participar</button>
+</div>
+
+<h2>🎟 Rifas de carros</h2>
+
+<div class="card">
+<h3>Jeep Compass 2022</h3>
+<p>Rifa: R$20 por número</p>
+<button>Comprar número</button>
+</div>
+
+<div class="card">
+<h3>Golf GTI</h3>
+<p>Rifa: R$25 por número</p>
+<button>Comprar número</button>
+</div>
+
+<h2>🚙 Carros usados</h2>
+
+<div class="card">
+<h3>Fiat Toro 2019</h3>
+<p>Preço: R$ 82.000</p>
+<button>Ver detalhes</button>
+</div>
+
+<div class="card">
+<h3>VW Nivus 2021</h3>
+<p>Preço: R$ 96.000</p>
+<button>Ver detalhes</button>
+</div>
+
+<div class="card">
+<h3>Fiat Fastback 2023</h3>
+<p>Preço: R$ 101.000</p>
+<button>Ver detalhes</button>
+</div>
+
+</div>
+
+<script>
+
+let lance = 42500
+
+function darLance(){
+lance += 500
+document.getElementById("lance").innerText = lance
+}
+
+</script>
+
+</body>
+</html>
